@@ -11,6 +11,7 @@ This demo contains the following branches:
 ## YouTube
 
 * [Colormap fading](https://www.youtube.com/watch?v=zVOsIYhJaMU)
+    * [Colormap fading, all sectors](https://youtu.be/xuIWzMJX0_c) - See [memory benchmark](https://youtu.be/qYQD5juqlPc)
 * [FOF fading](https://www.youtube.com/watch?v=L6h5f3h3B3s)
 
 ## Download Demo
@@ -48,7 +49,7 @@ The core changes are:
 * Clean up `extracolormap_t` to have only metadata variables like RGBA, fadestart, fadeend, and fog; and the lighttable itself.
 * Remove the `MAXCOLORMAPS` limit and `extra_colormaps[]` table and replace with a next/prev struct chain
 * New property `side_t->colormap_data` for storage during setup. `sector_t->extra_colormap` is for rendered colormaps only.
-    * This means multiple colormap lines can take the same control sector without conflicting. Also, colormap changes work for tag 65535 [srb20015](/uploads/0f1831c3813d14f69a3744c5e8a524d2/srb20015.gif)
+    * This means multiple colormap lines can take the same control sector without conflicting. Also, colormap changes work for tag 65535
 * Split `R_CreateColormap()` into `R_CreateLightTable()`, so that any code can create an arbitrary `extracolormap_t` and generate a colormap table for it
 * Smarter colormap string parsing, so that a map author can specify just alpha (`#A`) or just red (`#RR`) or just red and green (`#RRGG`) or nothing at all. Unspecified values have defaults. 
 * Utility functions, such as:
