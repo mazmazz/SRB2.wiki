@@ -13,6 +13,10 @@ This demo contains the following branches:
 * [Colormap fading](https://www.youtube.com/watch?v=zVOsIYhJaMU)
 * [FOF fading](https://www.youtube.com/watch?v=L6h5f3h3B3s)
 
+## Download Demo
+
+* 9/15/2018: [srb221-fadefof-sept2018.zip](https://github.com/mazmazz/SRB2/releases/download/public-fadefof-sept2018/srb221-fadefof-sept2018.zip)
+
 # Linedef Exec 420: Fade Lighting add duration timing
 
 Type 420 Fade Lighting took an input `x/tic` to change the lightlevel x times per tic. 
