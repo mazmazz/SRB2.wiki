@@ -8,6 +8,11 @@ This demo contains the following branches:
 * [public-polyobj-fade](https://github.com/mazmazz/SRB2/tree/public-polyobj-fade) - Fade PolyObject translucency
 * [public-fof-fix-movingplat](https://github.com/mazmazz/SRB2/tree/public-fof-fix-movingplat) - Fix bug that snaps player Z when disappearing moving platform
 
+## YouTube
+
+* [Colormap fading](https://www.youtube.com/watch?v=zVOsIYhJaMU)
+* [FOF fading](https://www.youtube.com/watch?v=L6h5f3h3B3s)
+
 # Linedef Exec 420: Fade Lighting add duration timing
 
 Type 420 Fade Lighting took an input `x/tic` to change the lightlevel x times per tic. 
