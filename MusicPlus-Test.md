@@ -22,6 +22,7 @@ WIP:
 * [Fade music scenarios](https://www.youtube.com/watch?v=QSBjUThemKI) - Dying, level end, warping
 * [Ambient music streams](https://www.youtube.com/watch?v=dhwETGwA7m8) - Switch between music "tracks" with the same position. Listen with headphones!
 * [Speed shoes music](https://www.youtube.com/watch?v=noD2FVEqAuY) - Same concept, just with different track lengths
+* [Non-native MIDI](https://www.youtube.com/watch?v=DMB5qy3dMEU) - Configurable MIDI instruments
 
 ## Download Demo
 
