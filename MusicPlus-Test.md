@@ -12,6 +12,7 @@ This demo contains the following branches:
 
 WIP:
 
+* [public-music-info] - Hold music metadata and load multiple tracks in memory at once, to support the below:
 * [public-musicplus-streams] - Multi-"track" music switching
 * [public-musicplus-libopenmpt] - Better MOD player (DLL needs rebuild, don't know how)
 
