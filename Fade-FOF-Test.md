@@ -16,7 +16,7 @@ This demo contains the following branches:
 
 ## Download Demo
 
-* 9/15/2018: [srb221-fadefof-sept2018.zip](https://github.com/mazmazz/SRB2/releases/download/public-fadefof-sept2018/srb221-fadefof-sept2018.zip)
+* 9/20/2018: [SRB2-Public-FadeFOF-Sept2018b](https://github.com/mazmazz/SRB2/releases/tag/public-fadefof-sept2018)
 
 # Linedef Exec 420: Fade Lighting add duration timing
 
