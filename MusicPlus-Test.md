@@ -34,7 +34,7 @@ Meta-Branches (combo of multiple branches)
 
 # Download Demo
 
-* Forthcoming
+* [SRB2-Public-MusicPlus-Sept2018](https://github.com/mazmazz/SRB2/releases/tag/musicplus-demo-sept2018b)
 
 # Music Length Tagger
 
