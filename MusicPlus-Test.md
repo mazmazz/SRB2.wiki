@@ -43,4 +43,4 @@ In order for the jingle resume feature to work properly, music lumps must be tag
 * [musiclengthms.zip](https://www.dropbox.com/s/y5hewbdo7um1aha/musiclengthms.zip?dl=0)
 * [Source](https://git.magicalgirl.moe/digiku/musictagger)
 
-`musicplus-demo` on Windows does not need this because it uses SDL Mixer X to tell song length. This branch, all other branches, and Linux, need this tag.
+`musicplus-demo` on Windows does not need this because it uses SDL Mixer X to tell song length. Individual branches -- and any branch on Linux -- need this tag.
