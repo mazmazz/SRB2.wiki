@@ -1,3 +1,6 @@
+* [See video demonstration here](https://streamable.com/n2phpw) -- credit RetroToaster
+* [Sign up for the beta](https://mazsrb2test.netlify.app/)
+
 ## Current Issues - 6/3/2020
 
 * No fullscreen support
