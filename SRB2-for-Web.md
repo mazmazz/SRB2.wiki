@@ -35,7 +35,7 @@ git remote add mazmazz https://github.com/mazmazz/SRB2.git
 git checkout mazmazz/emscripten-new
 
 # Build
-emmake make -k src/
+emmake make -C src/
 
 # Download assets into staging folder
 cd emscripten
